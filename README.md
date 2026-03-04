@@ -1,8 +1,7 @@
-<<<<<<< HEAD
 # Personal AI Consulting Website Generator
 
 ## What this is
-This project is a beginner-friendly static website generator for personal AI consulting sites. You edit one file (`content.json`), run a single build command, and the script generates `docs/index.html` for GitHub Pages deployment. It can optionally polish your About text with Anthropic Claude if you add an API key.
+This project is a beginner-friendly static website generator for personal AI consulting sites. You edit one file (`content.json`), run a single build command, and the script generates `docs/index.html` for GitHub Pages deployment. It can optionally polish your About text with Anthropic Claude or Gemini if you add an API key.
 
 ## Setup
 1. Clone this repository.
@@ -21,6 +20,3 @@ GitHub Pages serves this site from `docs/index.html`. Make sure your repository 
 
 ## Cost
 The Claude API is pay-per-token and has no required subscription plan. The AI enhancement step is completely optional—if you skip the API key, the build still works and uses your original About text.
-=======
-# Midterm_IS322
->>>>>>> daba91d53c2524cfe6a7e75ea509128e938817f8
