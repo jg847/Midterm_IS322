@@ -1,7 +1,7 @@
 {
-  "name": "Jeanpaul Garcia",
+  "name": "Jordan Lee",
   "tagline": "AI Consultant helping teams ship practical automation and analytics solutions.",
-  "about": "Jeanpaul partners with startups and small businesses to identify high-impact AI opportunities, design realistic roadmaps, and deliver production-ready solutions without unnecessary complexity.",
+  "about": "Jordan partners with startups and small businesses to identify high-impact AI opportunities, design realistic roadmaps, and deliver production-ready solutions without unnecessary complexity.",
   "services": [
     {
       "title": "AI Strategy & Roadmapping",
@@ -16,6 +16,6 @@
       "description": "Rapidly prototype AI-powered features and integrate them into existing products with measurable outcomes."
     }
   ],
-  "email": "jg847@njit.edu",
-  "linkedin": "https://www.linkedin.com/in/jeanpaul-garcia-724017293/"
+  "email": "jordan.lee.consulting@example.com",
+  "linkedin": "https://www.linkedin.com/in/jordan-lee-ai"
 }
