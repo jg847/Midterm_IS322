@@ -1,0 +1,12 @@
+{
+  "name": "ai-consulting-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal AI consulting website generator for GitHub Pages.",
+  "scripts": {
+    "build": "node build.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
